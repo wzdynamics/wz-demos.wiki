@@ -22,6 +22,10 @@ Seven scenarios demonstrate a 7-DOF vehicle model using pedal inputs, accelerati
 | Curve following | [90-degree left corner with braking](https://wzdynamics.github.io/wz-demos/vehicle_dynamics/#corner_90) |
 | Curve following | [Highway curve](https://wzdynamics.github.io/wz-demos/vehicle_dynamics/#highway_curve) |
 
+## Contact
+
+Email: [wz.team@outlook.com](mailto:wz.team@outlook.com)
+
 ## Adding a demo folder
 
 Add the folder and its HTML page to the repository, then add a row to the table above with links to the folder and its published page. GitHub Pages publishes the repository's `main` branch from the root; the page URL follows `https://wzdynamics.github.io/wz-demos/<folder>/` when the folder contains `index.html`. Update this wiki index when new folders are added.
